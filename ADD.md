@@ -9,6 +9,36 @@ Move's target audience is smartphone using college students who are active in th
 A typical user will be triggered by push notification to view an invite to an event hosted by their friend or an organization he or she supports in his or her community. Another trigger is the need for plans on a Friday or Saturday. He or she will view the hot moves and see the most rsvp'd events being attended by the users his or her age in his or her city. While in the app, the timeline will show relevant actions by the others the user supports. The user can create new events, support new organizations in his or her community, find friends, and interact with public events and invites.
 
 ## Technical
+-See Data Model and sketch layouts
 
 
 ## MVP Milestones
+Week 1
+-User
+-Move (Event)
+-Movement (Organization)
+-External Move View
+-Selection
+
+Week 2
+-Forwarding
+-RSVP'ing
+-Deleting
+-Search
+-Inviting in app
+-Inviting by text
+
+Week 3
+-Settings
+-Login/SignUp
+-Import Contacts
+-Hot Moves Feature
+-Invites Tab
+
+Week 4
+-Touch Up Designs
+-User Testing
+-Splash Page
+-Brand Ambassador application
+-Share Feature
+-User Profile
